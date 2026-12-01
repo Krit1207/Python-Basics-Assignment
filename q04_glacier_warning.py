@@ -1,3 +1,4 @@
+# Q4: Simulate lake levels and issue a warning and danger alert.
 level = 17.2
 rise = 0.3
 hour = 0

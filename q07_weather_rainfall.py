@@ -1,3 +1,4 @@
+# Q7: Summarise daily temperatures and rainfall.
 temps = [18.5, 21.0, 22.4, 19.8, 24.1, 25.3, 20.2]
 rain = [0, 12.5, 70.2, 118.0, 3.4, 0, 66.0]
 

@@ -1,4 +1,4 @@
-# Q3: Read subject marks and calculate the exam result.
+# Q3: Calculate subject grades and print one overall exam result.
 
 subjects = ["Nepali", "English", "Maths", "Science", "Computer"]
 total_points = 0.0
@@ -30,25 +30,25 @@ for subject in subjects:
     if grade == "NG":
         ng_count += 1
 
-    gpa = total_points / len(subjects)
+if ng_count > 0:
+    subject_label = "subject" if ng_count == 1 else "subjects"
+    print(f"Not Graded in {ng_count} {subject_label}.")
+else:
+    gpa = round(total_points / len(subjects), 2)
 
-    if ng_count > 0:
-        subject_label = "subject" if ng_count == 1 else "subjects"
-        print(f"Not Graded in {ng_count} {subject_label}.")
-    else:
-     if gpa >= 3.6:
+    if gpa >= 3.6:
         overall_grade = "A+"
-     elif gpa >= 3.2:
+    elif gpa >= 3.2:
         overall_grade = "A"
-     elif gpa >= 2.8:
+    elif gpa >= 2.8:
         overall_grade = "B+"
-     elif gpa >= 2.4:
+    elif gpa >= 2.4:
         overall_grade = "B"
-     elif gpa >= 2.0:
+    elif gpa >= 2.0:
         overall_grade = "C+"
-     elif gpa >= 1.6:
+    elif gpa >= 1.6:
         overall_grade = "C"
-     else:
+    else:
         overall_grade = "D"
 
-     print(f"GPA: {gpa:.2f} Overall grade: {overall_grade}")
+    print(f"GPA: {gpa:.2f} Overall grade: {overall_grade}")

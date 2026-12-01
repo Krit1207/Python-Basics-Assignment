@@ -1,3 +1,4 @@
+# Q5: Calculate hydropower output, daily energy, and plant size.
 def power_kw(flow, head, efficiency=0.85):
     return 9.81 * flow * head * efficiency
 

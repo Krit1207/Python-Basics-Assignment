@@ -1,3 +1,4 @@
+# Q10: Calculate hero win rates and group heroes by role.
 heroes = {
     "Layla": {"role": "Marksman", "matches": 40, "wins": 26},
     "Tigreal": {"role": "Tank", "matches": 25, "wins": 12},

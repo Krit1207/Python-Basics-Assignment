@@ -1,3 +1,4 @@
+# Q8: Summarise imports, exports, and trading partners.
 trade = [
     ("Carpet", "USA", "export", 12.5),
     ("Petroleum", "India", "import", 210.0),

@@ -1,3 +1,4 @@
+# Q9: Compare tourist destinations visited by three groups.
 group_a = {"Kathmandu", "Pokhara", "Chitwan", "Lumbini"}
 group_b = {"Kathmandu", "Pokhara", "Everest Base Camp", "Bandipur"}
 group_c = {"Pokhara", "Rara Lake", "Lumbini"}
